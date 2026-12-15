@@ -783,3 +783,32 @@ h3 {
     height: 22rem;
   }
 }
+
+/* About and Strategy layout refinements. */
+.hero-about h1 { max-width: none; font-size: clamp(3.2rem, 6.1vw, 5.3rem); }
+.hero-about h1 span { display: block; }
+.strategy-hero h1 { max-width: 15ch; }
+.about-profile .content-card > p + p { margin-top: 1.15rem; }
+@media (max-width: 640px) {
+  .hero-about h1, .strategy-hero h1 { font-size: clamp(2.8rem, 12vw, 4.2rem); overflow-wrap: normal; }
+}
+
+
+/* About: editorial pull quote, separate from the profile body. */
+.profile-quote {
+  margin: 2.8rem 0 0;
+  padding: 0 1rem 0 1.4rem;
+  border-left: 2px solid var(--accent-soft);
+  max-width: 33rem;
+}
+.profile-quote p {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.75rem, 2.65vw, 2.25rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.24;
+  color: var(--text);
+}
+@media (max-width: 640px) {
+  .profile-quote { margin-top: 2rem; padding-left: 1.1rem; }
+}
